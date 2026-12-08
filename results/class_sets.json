@@ -1,0 +1,50 @@
+{
+  "set": "rule",
+  "classes": [
+    "Worker",
+    "Static crane",
+    "Hanging head",
+    "Excavator",
+    "Truck",
+    "Other vehicle"
+  ],
+  "eval_min_instances": 10,
+  "eval_classes": {
+    "1": [
+      "Worker",
+      "Static crane",
+      "Hanging head",
+      "Crane",
+      "Roller",
+      "Bulldozer",
+      "Excavator",
+      "Truck",
+      "Loader",
+      "Pump truck",
+      "Concrete mixer",
+      "Pile driving",
+      "Other vehicle"
+    ],
+    "2": [
+      "Worker",
+      "Static crane",
+      "Hanging head",
+      "Excavator",
+      "Truck",
+      "Pump truck",
+      "Concrete mixer",
+      "Other vehicle"
+    ],
+    "3": [
+      "Worker",
+      "Static crane",
+      "Hanging head",
+      "Crane",
+      "Excavator",
+      "Truck",
+      "Pump truck",
+      "Concrete mixer",
+      "Other vehicle"
+    ]
+  }
+}
